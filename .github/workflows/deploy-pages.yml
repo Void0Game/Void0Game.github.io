@@ -38,8 +38,8 @@ jobs:
 
       - name: Install the browser build
         env:
-          WEB_RELEASE: https://github.com/romajs/game-downloads/releases/download/void0-web-balanced-6abb3e6
-          WEB_SHA256: 6abb3e6a7832c25f49d709eb2044a9753136899ad80d1245b9079d96582d52f6
+          WEB_RELEASE: https://github.com/romajs/game-downloads/releases/download/void0-web-full-hd-8d5428e
+          WEB_SHA256: 8d5428ef228bd3ac218c984a92ad577fe221ceed153d736b15028e777e6abf29
         run: |
           archive="$RUNNER_TEMP/VOID0-Web.zip"
           curl --fail --location --silent --show-error --retry 3 "$WEB_RELEASE/VOID0-Web.zip" --output "$archive"
