@@ -11,8 +11,8 @@ The current presentation tracks Void0 v0.21.0 while focusing on the lasting
 game fantasy: sixteen-Signal survival, weaponized movement, signed Signal
 Score, dynamic Fade pressure, electronic adrenaline, career progression, six
 stored power-ups, and hostile collapsing Frames. The release presents Tempest
-and Singularity with Prime Circuit Solo and Prime Teams 8v8 in an offline-only
-desktop build.
+and Singularity with Prime Circuit Solo and Prime Teams 8v8 in the offline
+game.
 
 ## Brand language
 
@@ -35,6 +35,13 @@ Create a production build with:
 npm run build
 npm run preview
 ```
+
+## Browser edition
+
+**Play in Browser** opens `/play/`. The Pages workflow downloads a versioned
+`VOID0-Web.zip` from `romajs/game-downloads`, verifies its SHA-256, and
+extracts the game and its background soundtrack into `dist/play/`.
+Update the pinned release and hash in the Pages workflow for each Web build.
 
 ## Release integration
 
